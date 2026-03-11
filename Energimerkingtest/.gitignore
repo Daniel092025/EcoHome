@@ -1,0 +1,17 @@
+# Build outputs
+bin/
+obj/
+
+# Local database
+*.db
+*.db-shm
+*.db-wal
+
+# Data files (large — keep locally, not in git)
+*.csv
+*.xl
+*.xlsx
+*.xls
+
+# dotenv
+.env
